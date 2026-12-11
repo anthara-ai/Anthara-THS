@@ -27,8 +27,8 @@ issues found while rolling out Anthara. It holds no code — everything happens 
 | `needs-info` label | We need more detail from you to move forward |
 | Closed | Fixed, answered, or agreed not to pursue (with a comment saying which) |
 
-We triage new issues every working day. For anything blocking production use,
-choose **Critical** severity in the form — it is flagged for immediate attention.
+We review new issues regularly. For anything blocking production use, choose
+**Critical** severity in the form so it stands out.
 
 ## Tips for a good report
 
