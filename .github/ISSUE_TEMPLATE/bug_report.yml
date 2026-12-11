@@ -1,0 +1,72 @@
+name: Bug report
+description: Something is broken or behaves unexpectedly.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not include patient data (PHI), customer data, passwords, tokens or keys** — in text, logs or screenshots. Redact first.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Sign-in / access (Microsoft)
+        - GitLab connection
+        - Web dashboard
+        - Claude Code plugin (anthara)
+        - Org memory / standards
+        - Workflows
+        - Coding jobs
+        - Installation / deployment
+        - Other / not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Critical — blocks production use, no workaround
+        - High — major feature broken, workaround is painful
+        - Medium — feature partly broken, workaround exists
+        - Low — cosmetic or minor annoyance
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Go to ...
+        2. Click ...
+        3. See error ...
+  - type: input
+    id: when
+    attributes:
+      label: When did it happen?
+      description: Date and time, with time zone.
+      placeholder: 2026-12-11 14:30 IST
+  - type: input
+    id: where
+    attributes:
+      label: Where?
+      description: Page URL, command, or repository name.
+  - type: textarea
+    id: logs
+    attributes:
+      label: Error messages or logs (redacted)
+      render: text
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or recordings
+      description: Drag files here. Redact sensitive data first.
